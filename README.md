@@ -10,6 +10,7 @@
 ![License](https://img.shields.io/badge/license-MIT-lightgrey)
 
 ---
+  ## 📸 Project Screenshots
 ### System Dashboard
 ![Kisan-Query-Intelligence Dashboard](dashboard(2).png)
 ## 1. Overview
