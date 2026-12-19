@@ -1,0 +1,19 @@
+{
+  "classical": {
+    "model": "TF-IDF + Linear SVM",
+    "accuracy": 0.7802832502571406,
+    "macro_f1": 0.5412081926420835,
+    "weighted_f1": 0.7853299103901716
+  },
+  "embedding": {
+    "model": "Embeddings (multilingual MiniLM) + Logistic Regression",
+    "accuracy": 0.4110738255033557,
+    "macro_f1": 0.2018161284608481,
+    "weighted_f1": 0.4761511132304612,
+    "n_train": 4387,
+    "n_val": 596,
+    "n_features": 384,
+    "train_seconds": 2.2
+  },
+  "generated_at": "2026-11-30 10:41:11"
+}

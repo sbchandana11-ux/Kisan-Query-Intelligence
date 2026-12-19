@@ -1,0 +1,361 @@
+{
+  "n_queries": 50,
+  "hit@3": 0.44,
+  "entity_extraction_success": 0.56,
+  "crash_rate": 0.0,
+  "mean_latency_ms": 55.9,
+  "semantic_available": true,
+  "type": "SIMULATED (not official hidden test)",
+  "details": [
+    {
+      "query": "Test Call.",
+      "hit@3": false,
+      "n_entities": 0,
+      "latency_ms": 119.4,
+      "n_results": 3
+    },
+    {
+      "query": "Weed management for wasteland",
+      "hit@3": true,
+      "n_entities": 0,
+      "latency_ms": 57.5,
+      "n_results": 3
+    },
+    {
+      "query": "Farmer asked price detail of Groundnut in Kurnool mandi.",
+      "hit@3": false,
+      "n_entities": 1,
+      "latency_ms": 66.0,
+      "n_results": 3
+    },
+    {
+      "query": "bajra ki bubai kab tak kare ?",
+      "hit@3": true,
+      "n_entities": 1,
+      "latency_ms": 59.3,
+      "n_results": 3
+    },
+    {
+      "query": "onion development",
+      "hit@3": true,
+      "n_entities": 1,
+      "latency_ms": 57.1,
+      "n_results": 3
+    },
+    {
+      "query": "Dhan ki fasal barish ke karan kharab ho gayi hai fasal ka bima Kisan Credit Card",
+      "hit@3": true,
+      "n_entities": 1,
+      "latency_ms": 76.8,
+      "n_results": 3
+    },
+    {
+      "query": "WEED MANAGEMENT IN COTTON",
+      "hit@3": true,
+      "n_entities": 1,
+      "latency_ms": 44.6,
+      "n_results": 3
+    },
+    {
+      "query": "ROOT ROT IN GUAR",
+      "hit@3": false,
+      "n_entities": 2,
+      "latency_ms": 41.8,
+      "n_results": 3
+    },
+    {
+      "query": "TELL ME CONTROL OF KATRA",
+      "hit@3": false,
+      "n_entities": 0,
+      "latency_ms": 42.7,
+      "n_results": 3
+    },
+    {
+      "query": "Give me weather information...?",
+      "hit@3": false,
+      "n_entities": 0,
+      "latency_ms": 57.2,
+      "n_results": 3
+    },
+    {
+      "query": "Farmer wants information regarding   control of False Smut disease in Paddy crop",
+      "hit@3": false,
+      "n_entities": 2,
+      "latency_ms": 71.8,
+      "n_results": 3
+    },
+    {
+      "query": "sf",
+      "hit@3": true,
+      "n_entities": 0,
+      "latency_ms": 42.1,
+      "n_results": 3
+    },
+    {
+      "query": "Information regarding how to control insects in paddy crops?",
+      "hit@3": false,
+      "n_entities": 1,
+      "latency_ms": 67.9,
+      "n_results": 3
+    },
+    {
+      "query": "GEHU ME PILA PAN HAI",
+      "hit@3": false,
+      "n_entities": 1,
+      "latency_ms": 40.4,
+      "n_results": 3
+    },
+    {
+      "query": "mausam ki jankari de",
+      "hit@3": true,
+      "n_entities": 0,
+      "latency_ms": 49.0,
+      "n_results": 3
+    },
+    {
+      "query": "Fertilizer application in cauliflower-",
+      "hit@3": false,
+      "n_entities": 1,
+      "latency_ms": 53.8,
+      "n_results": 3
+    },
+    {
+      "query": "Asking about black gram foliar application",
+      "hit@3": true,
+      "n_entities": 2,
+      "latency_ms": 53.6,
+      "n_results": 3
+    },
+    {
+      "query": "Asking about agricultural application",
+      "hit@3": false,
+      "n_entities": 0,
+      "latency_ms": 51.0,
+      "n_results": 3
+    },
+    {
+      "query": "sms sewa lagwani hai",
+      "hit@3": true,
+      "n_entities": 0,
+      "latency_ms": 53.8,
+      "n_results": 3
+    },
+    {
+      "query": "ASKED ABOUT TO DISEASE CONTROL IN \n",
+      "hit@3": false,
+      "n_entities": 0,
+      "latency_ms": 58.1,
+      "n_results": 3
+    },
+    {
+      "query": "INFORMATION RGEARDING FOR THE CONTROL OF SHEATH BLIGHT ATTACK ON PADDY(JHONA) CR",
+      "hit@3": false,
+      "n_entities": 2,
+      "latency_ms": 131.0,
+      "n_results": 3
+    },
+    {
+      "query": "KCC RELATED QUERY ",
+      "hit@3": false,
+      "n_entities": 0,
+      "latency_ms": 46.4,
+      "n_results": 3
+    },
+    {
+      "query": "qwsd",
+      "hit@3": true,
+      "n_entities": 0,
+      "latency_ms": 46.2,
+      "n_results": 3
+    },
+    {
+      "query": "pashu bimar hai?",
+      "hit@3": true,
+      "n_entities": 0,
+      "latency_ms": 53.3,
+      "n_results": 3
+    },
+    {
+      "query": "BRINJAL FRUIT BORER",
+      "hit@3": false,
+      "n_entities": 2,
+      "latency_ms": 49.8,
+      "n_results": 3
+    },
+    {
+      "query": "Asked about release date of 20th installment of PM Kisan Samman Nidhi scheme\n",
+      "hit@3": false,
+      "n_entities": 0,
+      "latency_ms": 66.5,
+      "n_results": 3
+    },
+    {
+      "query": "TELL ME ABOUT WEATHER INFORMATION OF JHUNJHUNU ?",
+      "hit@3": false,
+      "n_entities": 0,
+      "latency_ms": 54.3,
+      "n_results": 3
+    },
+    {
+      "query": "Asking about Brown leaf spot management in paddy",
+      "hit@3": false,
+      "n_entities": 3,
+      "latency_ms": 66.4,
+      "n_results": 3
+    },
+    {
+      "query": "INFORMATION REGARDING FOR THE SEED TREATMENT OF POTATO(ALOO)?",
+      "hit@3": false,
+      "n_entities": 1,
+      "latency_ms": 52.8,
+      "n_results": 3
+    },
+    {
+      "query": "fungal disease",
+      "hit@3": true,
+      "n_entities": 1,
+      "latency_ms": 47.6,
+      "n_results": 3
+    },
+    {
+      "query": "Asking about Salem today weather Report",
+      "hit@3": false,
+      "n_entities": 0,
+      "latency_ms": 49.9,
+      "n_results": 3
+    },
+    {
+      "query": "Late Varity of Wheat?",
+      "hit@3": true,
+      "n_entities": 1,
+      "latency_ms": 47.4,
+      "n_results": 3
+    },
+    {
+      "query": "asked for weather report of indi",
+      "hit@3": true,
+      "n_entities": 0,
+      "latency_ms": 53.7,
+      "n_results": 3
+    },
+    {
+      "query": "TELL ME MICRO NUTRIENT MANAGEMENT",
+      "hit@3": false,
+      "n_entities": 1,
+      "latency_ms": 46.4,
+      "n_results": 3
+    },
+    {
+      "query": "tell me white crub in groundnut",
+      "hit@3": true,
+      "n_entities": 1,
+      "latency_ms": 50.2,
+      "n_results": 3
+    },
+    {
+      "query": "Information  regarding control of grasshopper and aphid in paddy ?\n",
+      "hit@3": true,
+      "n_entities": 3,
+      "latency_ms": 63.0,
+      "n_results": 3
+    },
+    {
+      "query": "plz give information of insect in wheat crop ?",
+      "hit@3": true,
+      "n_entities": 1,
+      "latency_ms": 58.8,
+      "n_results": 3
+    },
+    {
+      "query": "Rain fall forecast of Balangir  District Patnagarh  Block ",
+      "hit@3": false,
+      "n_entities": 0,
+      "latency_ms": 55.8,
+      "n_results": 3
+    },
+    {
+      "query": "gehu ki late prajati",
+      "hit@3": true,
+      "n_entities": 1,
+      "latency_ms": 49.8,
+      "n_results": 3
+    },
+    {
+      "query": "seeds",
+      "hit@3": true,
+      "n_entities": 0,
+      "latency_ms": 45.8,
+      "n_results": 3
+    },
+    {
+      "query": "Give me varities of wheat..?",
+      "hit@3": false,
+      "n_entities": 1,
+      "latency_ms": 48.2,
+      "n_results": 3
+    },
+    {
+      "query": "NUTRIENT MANAGEMENT IN CHILLI",
+      "hit@3": false,
+      "n_entities": 1,
+      "latency_ms": 42.8,
+      "n_results": 3
+    },
+    {
+      "query": "contact no. of mpkv rahuri",
+      "hit@3": true,
+      "n_entities": 0,
+      "latency_ms": 48.3,
+      "n_results": 3
+    },
+    {
+      "query": "Information reagrding Weather Today in Kangra Distt. ?",
+      "hit@3": false,
+      "n_entities": 0,
+      "latency_ms": 57.4,
+      "n_results": 3
+    },
+    {
+      "query": "Farmer wants to know information about control of disease/Insect in Paddy crop? ",
+      "hit@3": false,
+      "n_entities": 1,
+      "latency_ms": 69.2,
+      "n_results": 3
+    },
+    {
+      "query": "TELL ME ABOUT RAINFALL",
+      "hit@3": false,
+      "n_entities": 0,
+      "latency_ms": 43.4,
+      "n_results": 3
+    },
+    {
+      "query": "INFORMATION ABOUT POULTRY FARM",
+      "hit@3": false,
+      "n_entities": 1,
+      "latency_ms": 41.8,
+      "n_results": 3
+    },
+    {
+      "query": "gehun me weed control",
+      "hit@3": true,
+      "n_entities": 1,
+      "latency_ms": 53.4,
+      "n_results": 3
+    },
+    {
+      "query": "TELL ME KATRA CONTROL",
+      "hit@3": false,
+      "n_entities": 0,
+      "latency_ms": 42.4,
+      "n_results": 3
+    },
+    {
+      "query": "variety wheat",
+      "hit@3": true,
+      "n_entities": 1,
+      "latency_ms": 47.4,
+      "n_results": 3
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "sample": "wsd_annotated.csv",
+  "n_examples": 25,
+  "lesk_accuracy": 0.68,
+  "contextual_accuracy": 0.92,
+  "method_agreement": 0.68,
+  "contextual_method": "sentence-transformer cosine",
+  "per_term": {
+    "rust": {
+      "n": 3,
+      "lesk": 2,
+      "contextual": 3
+    },
+    "blast": {
+      "n": 2,
+      "lesk": 1,
+      "contextual": 2
+    },
+    "wilt": {
+      "n": 2,
+      "lesk": 1,
+      "contextual": 1
+    },
+    "borer": {
+      "n": 2,
+      "lesk": 2,
+      "contextual": 2
+    },
+    "rot": {
+      "n": 2,
+      "lesk": 1,
+      "contextual": 1
+    },
+    "smut": {
+      "n": 2,
+      "lesk": 1,
+      "contextual": 2
+    },
+    "mildew": {
+      "n": 2,
+      "lesk": 2,
+      "contextual": 2
+    },
+    "scale": {
+      "n": 2,
+      "lesk": 1,
+      "contextual": 2
+    },
+    "mite": {
+      "n": 2,
+      "lesk": 1,
+      "contextual": 2
+    },
+    "mosaic": {
+      "n": 2,
+      "lesk": 2,
+      "contextual": 2
+    },
+    "blight": {
+      "n": 2,
+      "lesk": 1,
+      "contextual": 2
+    },
+    "canker": {
+      "n": 2,
+      "lesk": 2,
+      "contextual": 2
+    }
+  },
+  "limitation": "Author-annotated (25 contexts) by the same author as the sense inventory. Directional sanity check only; not an independent benchmark and not general WSD accuracy."
+}

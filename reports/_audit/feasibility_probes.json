@@ -1,0 +1,76 @@
+{
+  "crop_mention": {
+    "known_rows": 58295,
+    "verbatim_hit": 29388,
+    "verbatim_pct": 50.41,
+    "others_rows": 47033
+  },
+  "loc_mention": {
+    "DistrictName": {
+      "usable": 107430,
+      "in_text": 4621,
+      "pct": 4.3
+    },
+    "BlockName": {
+      "usable": 99054,
+      "in_text": 2346,
+      "pct": 2.37
+    },
+    "StateName": {
+      "usable": 109434,
+      "in_text": 787,
+      "pct": 0.72
+    }
+  },
+  "template_leak": {
+    "rows": 12488,
+    "agree": 11262,
+    "pct": 90.18
+  },
+  "vocab": {
+    "total_tokens": 608254,
+    "distinct_tokens": 11676,
+    "df_ge2": 5611,
+    "df_ge5": 2847,
+    "top": [
+      "weather",
+      "information",
+      "about",
+      "in",
+      "farmer",
+      "of",
+      "asked",
+      "me",
+      "query",
+      "on",
+      "regarding",
+      "tell",
+      "control",
+      "to",
+      "crop",
+      "asking",
+      "paddy",
+      "for",
+      "report",
+      "management"
+    ]
+  },
+  "pest_disease_probe": {
+    "pest": 8882,
+    "disease": 6073,
+    "either": 14907
+  },
+  "querytype_balance": {
+    "classes": 120,
+    "majority": "Weather",
+    "majority_pct": 37.47,
+    "ge100": 37,
+    "ge500": 20,
+    "lt10": 45
+  },
+  "repetition": {
+    "distinct": 41326,
+    "once": 33491,
+    "top1pct_coverage": 44.72
+  }
+}

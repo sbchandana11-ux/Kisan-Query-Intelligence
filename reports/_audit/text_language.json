@@ -1,0 +1,258 @@
+{
+  "train": {
+    "QueryText": {
+      "n": 109500,
+      "chars_mean": 37.18,
+      "chars_p50": 32,
+      "chars_p90": 65,
+      "chars_p99": 99,
+      "chars_max": 2822,
+      "words_mean": 5.82,
+      "words_p50": 5,
+      "words_p90": 10,
+      "words_max": 94,
+      "zero_len": 7
+    },
+    "KccAns": {
+      "n": 109500,
+      "chars_mean": 111.4,
+      "chars_p50": 69,
+      "chars_p90": 263,
+      "chars_p99": 472,
+      "chars_max": 7165,
+      "words_mean": 18.9,
+      "words_p50": 12,
+      "words_p90": 46,
+      "words_max": 1179,
+      "zero_len": 814
+    },
+    "KccAns_eng": {
+      "n": 1490,
+      "chars_mean": 85.56,
+      "chars_p50": 65,
+      "chars_p90": 141,
+      "chars_p99": 377,
+      "chars_max": 2061,
+      "words_mean": 14.56,
+      "words_p50": 11,
+      "words_p90": 27,
+      "words_max": 324,
+      "zero_len": 0
+    },
+    "scripts": {
+      "QueryText": {
+        "Latin only": 109346,
+        "<none/digits/punct>": 154
+      },
+      "KccAns": {
+        "Latin only": 73006,
+        "other:Gujarati+Latin": 2539,
+        "Devanagari(+Latin)": 20442,
+        "other:Malayalam": 324,
+        "<none/digits/punct>": 2954,
+        "other:Gurmukhi+Latin": 653,
+        "other:Gujarati": 3075,
+        "other:Latin+Telugu": 593,
+        "other:Gurmukhi": 698,
+        "other:Tamil": 2607,
+        "other:Latin+Tamil": 648,
+        "other:Bengali": 469,
+        "other:Bengali+Devanagari": 452,
+        "other:Bengali+Devanagari+Latin": 114,
+        "other:Telugu": 516,
+        "other:Bengali+Latin": 92,
+        "other:Devanagari+Gurmukhi+Latin": 47,
+        "other:Kannada": 49,
+        "other:Kannada+Latin": 26,
+        "other:Devanagari+Gurmukhi": 83,
+        "other:Latin+Odia": 19,
+        "other:Latin+Malayalam": 91,
+        "other:Devanagari+Gujarati": 2,
+        "other:Odia": 1
+      }
+    },
+    "encoding": {
+      "QueryText": {
+        "mojibake": {},
+        "control_chars": 0,
+        "tabs": 3136,
+        "nbsp": 50,
+        "double_space": 9241,
+        "lead_or_trail_ws": 22734
+      },
+      "KccAns": {
+        "mojibake": {},
+        "control_chars": 0,
+        "tabs": 2341,
+        "nbsp": 551,
+        "double_space": 26056,
+        "lead_or_trail_ws": 27601
+      },
+      "BlockName": {
+        "mojibake": {},
+        "control_chars": 0,
+        "tabs": 20,
+        "nbsp": 0,
+        "double_space": 5736,
+        "lead_or_trail_ws": 5561
+      },
+      "DistrictName": {
+        "mojibake": {},
+        "control_chars": 0,
+        "tabs": 0,
+        "nbsp": 0,
+        "double_space": 196,
+        "lead_or_trail_ws": 399
+      },
+      "StateName": {
+        "mojibake": {},
+        "control_chars": 0,
+        "tabs": 0,
+        "nbsp": 0,
+        "double_space": 0,
+        "lead_or_trail_ws": 0
+      },
+      "QueryType": {
+        "mojibake": {},
+        "control_chars": 0,
+        "tabs": 23165,
+        "nbsp": 0,
+        "double_space": 8,
+        "lead_or_trail_ws": 23165
+      },
+      "Crop": {
+        "mojibake": {},
+        "control_chars": 0,
+        "tabs": 0,
+        "nbsp": 0,
+        "double_space": 159,
+        "lead_or_trail_ws": 807
+      }
+    }
+  },
+  "test": {
+    "QueryText": {
+      "n": 500,
+      "chars_mean": 36.47,
+      "chars_p50": 31,
+      "chars_p90": 64,
+      "chars_p99": 97,
+      "chars_max": 116,
+      "words_mean": 5.81,
+      "words_p50": 5,
+      "words_p90": 10,
+      "words_max": 18,
+      "zero_len": 0
+    },
+    "KccAns": {
+      "n": 500,
+      "chars_mean": 110.61,
+      "chars_p50": 74,
+      "chars_p90": 268,
+      "chars_p99": 385,
+      "chars_max": 645,
+      "words_mean": 19.03,
+      "words_p50": 12,
+      "words_p90": 47,
+      "words_max": 127,
+      "zero_len": 3
+    },
+    "KccAns_eng": {
+      "n": 10,
+      "chars_mean": 75.9,
+      "chars_p50": 75,
+      "chars_p90": 114,
+      "chars_p99": 139,
+      "chars_max": 142,
+      "words_mean": 12.9,
+      "words_p50": 12,
+      "words_p90": 22,
+      "words_max": 24,
+      "zero_len": 0
+    },
+    "scripts": {
+      "QueryText": {
+        "Latin only": 499,
+        "<none/digits/punct>": 1
+      },
+      "KccAns": {
+        "Devanagari(+Latin)": 92,
+        "Latin only": 328,
+        "other:Tamil": 11,
+        "other:Latin+Malayalam": 2,
+        "other:Latin+Tamil": 4,
+        "other:Gujarati+Latin": 10,
+        "<none/digits/punct>": 15,
+        "other:Gurmukhi": 6,
+        "other:Gurmukhi+Latin": 3,
+        "other:Gujarati": 16,
+        "other:Latin+Telugu": 3,
+        "other:Malayalam": 1,
+        "other:Bengali": 2,
+        "other:Bengali+Devanagari": 3,
+        "other:Devanagari+Gurmukhi": 1,
+        "other:Devanagari+Gurmukhi+Latin": 1,
+        "other:Bengali+Devanagari+Latin": 1,
+        "other:Telugu": 1
+      }
+    },
+    "encoding": {
+      "QueryText": {
+        "mojibake": {},
+        "control_chars": 0,
+        "tabs": 10,
+        "nbsp": 0,
+        "double_space": 29,
+        "lead_or_trail_ws": 94
+      },
+      "KccAns": {
+        "mojibake": {},
+        "control_chars": 0,
+        "tabs": 12,
+        "nbsp": 5,
+        "double_space": 125,
+        "lead_or_trail_ws": 131
+      },
+      "BlockName": {
+        "mojibake": {},
+        "control_chars": 0,
+        "tabs": 0,
+        "nbsp": 0,
+        "double_space": 30,
+        "lead_or_trail_ws": 30
+      },
+      "DistrictName": {
+        "mojibake": {},
+        "control_chars": 0,
+        "tabs": 0,
+        "nbsp": 0,
+        "double_space": 0,
+        "lead_or_trail_ws": 0
+      },
+      "StateName": {
+        "mojibake": {},
+        "control_chars": 0,
+        "tabs": 0,
+        "nbsp": 0,
+        "double_space": 0,
+        "lead_or_trail_ws": 0
+      },
+      "QueryType": {
+        "mojibake": {},
+        "control_chars": 0,
+        "tabs": 109,
+        "nbsp": 0,
+        "double_space": 0,
+        "lead_or_trail_ws": 109
+      },
+      "Crop": {
+        "mojibake": {},
+        "control_chars": 0,
+        "tabs": 0,
+        "nbsp": 0,
+        "double_space": 4,
+        "lead_or_trail_ws": 10
+      }
+    }
+  }
+}

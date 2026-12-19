@@ -1,0 +1,1174 @@
+{
+  "train": {
+    "rows": 109500,
+    "cols": 16,
+    "columns": [
+      {
+        "col": "BlockName",
+        "dtype": "str",
+        "nulls": 0,
+        "null_pct": 0.0,
+        "empty_or_ws": 1,
+        "nunique": 5365,
+        "min_len": 2,
+        "median_len": 7.0,
+        "max_len": 30,
+        "top": [
+          [
+            "0   ",
+            5540
+          ],
+          [
+            "HANUMANGARH",
+            564
+          ],
+          [
+            "RAJGARH",
+            416
+          ],
+          [
+            "NOHAR",
+            394
+          ],
+          [
+            "JAISALMER",
+            353
+          ],
+          [
+            "BHADRA",
+            351
+          ]
+        ]
+      },
+      {
+        "col": "Category",
+        "dtype": "str",
+        "nulls": 0,
+        "null_pct": 0.0,
+        "empty_or_ws": 0,
+        "nunique": 25,
+        "min_len": 1,
+        "median_len": 6.0,
+        "max_len": 29,
+        "top": [
+          [
+            "Others",
+            47617
+          ],
+          [
+            "Cereals",
+            17789
+          ],
+          [
+            "Vegetables",
+            11807
+          ],
+          [
+            "Pulses",
+            6625
+          ],
+          [
+            "Oilseeds",
+            5169
+          ],
+          [
+            "Fiber Crops",
+            4279
+          ]
+        ]
+      },
+      {
+        "col": "CreatedOn",
+        "dtype": "str",
+        "nulls": 0,
+        "null_pct": 0.0,
+        "empty_or_ws": 0,
+        "nunique": 107463,
+        "min_len": 19,
+        "median_len": 23.0,
+        "max_len": 23,
+        "top": [
+          [
+            "2012-08-21T06:15:00",
+            29
+          ],
+          [
+            "2012-08-27T14:20:00",
+            28
+          ],
+          [
+            "2012-08-01T14:02:00",
+            25
+          ],
+          [
+            "2012-08-19T14:05:00",
+            20
+          ],
+          [
+            "2012-08-19T14:16:00",
+            20
+          ],
+          [
+            "2012-08-27T14:25:00",
+            20
+          ]
+        ]
+      },
+      {
+        "col": "Crop",
+        "dtype": "str",
+        "nulls": 0,
+        "null_pct": 0.0,
+        "empty_or_ws": 0,
+        "nunique": 364,
+        "min_len": 1,
+        "median_len": 6.0,
+        "max_len": 50,
+        "top": [
+          [
+            "Others",
+            47033
+          ],
+          [
+            "Paddy (Dhan)",
+            10282
+          ],
+          [
+            "Wheat",
+            7152
+          ],
+          [
+            "Cotton (Kapas)",
+            4270
+          ],
+          [
+            "Green Gram (Moong Bean/ Moong)",
+            2312
+          ],
+          [
+            "Groundnut (pea nut/mung phalli)",
+            2202
+          ]
+        ]
+      },
+      {
+        "col": "DistrictName",
+        "dtype": "str",
+        "nulls": 0,
+        "null_pct": 0.0,
+        "empty_or_ws": 0,
+        "nunique": 604,
+        "min_len": 2,
+        "median_len": 7.0,
+        "max_len": 38,
+        "top": [
+          [
+            "HANUMANGARH",
+            1394
+          ],
+          [
+            "BARMER",
+            1332
+          ],
+          [
+            "NAGAUR",
+            1067
+          ],
+          [
+            "AHMADNAGAR",
+            1010
+          ],
+          [
+            "HISSAR",
+            984
+          ],
+          [
+            "BHATINDA",
+            952
+          ]
+        ]
+      },
+      {
+        "col": "KCCCallID",
+        "dtype": "int64",
+        "nulls": 0,
+        "null_pct": 0.0,
+        "empty_or_ws": null,
+        "nunique": 109371,
+        "min_len": null,
+        "median_len": null,
+        "max_len": null,
+        "top": [
+          [
+            "441916",
+            2
+          ],
+          [
+            "1602557",
+            2
+          ],
+          [
+            "4406754",
+            2
+          ],
+          [
+            "3229811",
+            2
+          ],
+          [
+            "2769094",
+            2
+          ],
+          [
+            "1097049",
+            2
+          ]
+        ]
+      },
+      {
+        "col": "KccAns",
+        "dtype": "str",
+        "nulls": 0,
+        "null_pct": 0.0,
+        "empty_or_ws": 820,
+        "nunique": 69507,
+        "min_len": 0,
+        "median_len": 69.0,
+        "max_len": 7165,
+        "top": [
+          [
+            "",
+            814
+          ],
+          [
+            "NA",
+            730
+          ],
+          [
+            "RAIN POSSIBILITY IN NEXT 3-4 DAYS AND CLOUDY SKY",
+            718
+          ],
+          [
+            "NO RAIN POSSIBILITY IN NEXT 3-4 DAYS BUT CLOUDY SKY",
+            676
+          ],
+          [
+            "NO RAIN POSSIBILITY IN NEXT 5 DAYS BUT CLOUDY SKY",
+            387
+          ],
+          [
+            "RAIN POSSIBILITY UPTO NEXT 2-3 DAYS",
+            382
+          ]
+        ]
+      },
+      {
+        "col": "QueryText",
+        "dtype": "str",
+        "nulls": 0,
+        "null_pct": 0.0,
+        "empty_or_ws": 9,
+        "nunique": 51146,
+        "min_len": 0,
+        "median_len": 32.0,
+        "max_len": 2822,
+        "top": [
+          [
+            "Farmer asked query on Weather",
+            11669
+          ],
+          [
+            "TELL ME ABOUT WEATHER INFORMATION ?",
+            4562
+          ],
+          [
+            "weather report",
+            971
+          ],
+          [
+            "WEATHER REPORT",
+            829
+          ],
+          [
+            "Farmer asked query on Mandi details",
+            684
+          ],
+          [
+            "weather information ?",
+            600
+          ]
+        ]
+      },
+      {
+        "col": "QueryType",
+        "dtype": "str",
+        "nulls": 0,
+        "null_pct": 0.0,
+        "empty_or_ws": 0,
+        "nunique": 121,
+        "min_len": 1,
+        "median_len": 15.0,
+        "max_len": 88,
+        "top": [
+          [
+            "Weather",
+            41030
+          ],
+          [
+            "\tPlant Protection\t",
+            21778
+          ],
+          [
+            "Government Schemes",
+            10643
+          ],
+          [
+            "Nutrient Management",
+            4013
+          ],
+          [
+            "Fertilizer Use and Availability",
+            3705
+          ],
+          [
+            "Cultural Practices",
+            3441
+          ]
+        ]
+      },
+      {
+        "col": "Season",
+        "dtype": "str",
+        "nulls": 0,
+        "null_pct": 0.0,
+        "empty_or_ws": 0,
+        "nunique": 4,
+        "min_len": 2,
+        "median_len": 2.0,
+        "max_len": 6,
+        "top": [
+          [
+            "NA",
+            68640
+          ],
+          [
+            "KHARIF",
+            18897
+          ],
+          [
+            "RABI",
+            14593
+          ],
+          [
+            "JAYAD",
+            7370
+          ]
+        ]
+      },
+      {
+        "col": "Sector",
+        "dtype": "str",
+        "nulls": 0,
+        "null_pct": 0.0,
+        "empty_or_ws": 0,
+        "nunique": 10,
+        "min_len": 2,
+        "median_len": 11.0,
+        "max_len": 16,
+        "top": [
+          [
+            "AGRICULTURE",
+            87402
+          ],
+          [
+            "HORTICULTURE",
+            19135
+          ],
+          [
+            "9999",
+            1439
+          ],
+          [
+            "ANIMAL HUSBANDRY",
+            1295
+          ],
+          [
+            "FISHERIES",
+            165
+          ],
+          [
+            "256",
+            36
+          ]
+        ]
+      },
+      {
+        "col": "StateName",
+        "dtype": "str",
+        "nulls": 0,
+        "null_pct": 0.0,
+        "empty_or_ws": 0,
+        "nunique": 32,
+        "min_len": 2,
+        "median_len": 9.0,
+        "max_len": 17,
+        "top": [
+          [
+            "UTTAR PRADESH",
+            19874
+          ],
+          [
+            "RAJASTHAN",
+            13817
+          ],
+          [
+            "MAHARASHTRA",
+            11820
+          ],
+          [
+            "MADHYA PRADESH",
+            10285
+          ],
+          [
+            "HARYANA",
+            7451
+          ],
+          [
+            "PUNJAB",
+            6230
+          ]
+        ]
+      },
+      {
+        "col": "day",
+        "dtype": "int64",
+        "nulls": 0,
+        "null_pct": 0.0,
+        "empty_or_ws": null,
+        "nunique": 31,
+        "min_len": null,
+        "median_len": null,
+        "max_len": null,
+        "top": [
+          [
+            "11",
+            4882
+          ],
+          [
+            "12",
+            4398
+          ],
+          [
+            "10",
+            4315
+          ],
+          [
+            "27",
+            4216
+          ],
+          [
+            "2",
+            4196
+          ],
+          [
+            "26",
+            4191
+          ]
+        ]
+      },
+      {
+        "col": "month",
+        "dtype": "int64",
+        "nulls": 0,
+        "null_pct": 0.0,
+        "empty_or_ws": null,
+        "nunique": 12,
+        "min_len": null,
+        "median_len": null,
+        "max_len": null,
+        "top": [
+          [
+            "12",
+            17912
+          ],
+          [
+            "7",
+            16918
+          ],
+          [
+            "9",
+            14677
+          ],
+          [
+            "4",
+            8683
+          ],
+          [
+            "5",
+            8522
+          ],
+          [
+            "6",
+            7523
+          ]
+        ]
+      },
+      {
+        "col": "year",
+        "dtype": "int64",
+        "nulls": 0,
+        "null_pct": 0.0,
+        "empty_or_ws": null,
+        "nunique": 17,
+        "min_len": null,
+        "median_len": null,
+        "max_len": null,
+        "top": [
+          [
+            "2016",
+            14864
+          ],
+          [
+            "2017",
+            12245
+          ],
+          [
+            "2023",
+            11088
+          ],
+          [
+            "2015",
+            9524
+          ],
+          [
+            "2014",
+            9294
+          ],
+          [
+            "2019",
+            7981
+          ]
+        ]
+      },
+      {
+        "col": "KccAns_eng",
+        "dtype": "str",
+        "nulls": 108010,
+        "null_pct": 98.64,
+        "empty_or_ws": 0,
+        "nunique": 1398,
+        "min_len": 9,
+        "median_len": 65.0,
+        "max_len": 2061,
+        "top": [
+          [
+            "Recommended for today have light rainfall.",
+            6
+          ],
+          [
+            "Apply Urea 25 kg  + potash 15 kg + micronutrient 5 kg  /ac",
+            4
+          ],
+          [
+            "recommended for today have cloudy weather",
+            4
+          ],
+          [
+            "recommended for today and tommarrow cloudy weather and no possibility ",
+            4
+          ],
+          [
+            "explain the details",
+            4
+          ],
+          [
+            "recommended for hand weeding",
+            3
+          ]
+        ]
+      }
+    ]
+  },
+  "test": {
+    "rows": 500,
+    "cols": 16,
+    "columns": [
+      {
+        "col": "BlockName",
+        "dtype": "str",
+        "nulls": 0,
+        "null_pct": 0.0,
+        "empty_or_ws": 0,
+        "nunique": 412,
+        "min_len": 3,
+        "median_len": 7.0,
+        "max_len": 22,
+        "top": [
+          [
+            "0   ",
+            30
+          ],
+          [
+            "CHOHTAN",
+            4
+          ],
+          [
+            "NOHAR",
+            4
+          ],
+          [
+            "TARANAGAR",
+            4
+          ],
+          [
+            "RAJGARH",
+            3
+          ],
+          [
+            "JAMJODHPUR",
+            3
+          ]
+        ]
+      },
+      {
+        "col": "Category",
+        "dtype": "str",
+        "nulls": 0,
+        "null_pct": 0.0,
+        "empty_or_ws": 0,
+        "nunique": 17,
+        "min_len": 1,
+        "median_len": 6.0,
+        "max_len": 29,
+        "top": [
+          [
+            "Others",
+            212
+          ],
+          [
+            "Cereals",
+            78
+          ],
+          [
+            "Vegetables",
+            65
+          ],
+          [
+            "Pulses",
+            25
+          ],
+          [
+            "Oilseeds",
+            24
+          ],
+          [
+            "Fruits",
+            21
+          ]
+        ]
+      },
+      {
+        "col": "CreatedOn",
+        "dtype": "str",
+        "nulls": 0,
+        "null_pct": 0.0,
+        "empty_or_ws": 0,
+        "nunique": 500,
+        "min_len": 19,
+        "median_len": 23.0,
+        "max_len": 23,
+        "top": [
+          [
+            "2020-01-12T16:09:39.157",
+            1
+          ],
+          [
+            "2019-06-17T20:13:41.54",
+            1
+          ],
+          [
+            "2018-09-02T09:39:16.213",
+            1
+          ],
+          [
+            "2013-07-07T15:07:59",
+            1
+          ],
+          [
+            "2021-09-28T08:58:46.32",
+            1
+          ],
+          [
+            "2019-12-31T12:45:49.13",
+            1
+          ]
+        ]
+      },
+      {
+        "col": "Crop",
+        "dtype": "str",
+        "nulls": 0,
+        "null_pct": 0.0,
+        "empty_or_ws": 0,
+        "nunique": 78,
+        "min_len": 1,
+        "median_len": 6.0,
+        "max_len": 49,
+        "top": [
+          [
+            "Others",
+            207
+          ],
+          [
+            "Paddy (Dhan)",
+            42
+          ],
+          [
+            "Wheat",
+            33
+          ],
+          [
+            "Cotton (Kapas)",
+            17
+          ],
+          [
+            "Onion",
+            12
+          ],
+          [
+            "Chillies",
+            11
+          ]
+        ]
+      },
+      {
+        "col": "DistrictName",
+        "dtype": "str",
+        "nulls": 0,
+        "null_pct": 0.0,
+        "empty_or_ws": 0,
+        "nunique": 273,
+        "min_len": 3,
+        "median_len": 7.0,
+        "max_len": 38,
+        "top": [
+          [
+            "BARMER",
+            9
+          ],
+          [
+            "CHURU",
+            9
+          ],
+          [
+            "HANUMANGARH",
+            8
+          ],
+          [
+            "AHMADNAGAR",
+            7
+          ],
+          [
+            "SIRSA",
+            7
+          ],
+          [
+            "BHATINDA",
+            6
+          ]
+        ]
+      },
+      {
+        "col": "KCCCallID",
+        "dtype": "int64",
+        "nulls": 0,
+        "null_pct": 0.0,
+        "empty_or_ws": null,
+        "nunique": 500,
+        "min_len": null,
+        "median_len": null,
+        "max_len": null,
+        "top": [
+          [
+            "499411",
+            1
+          ],
+          [
+            "3473919",
+            1
+          ],
+          [
+            "7524000",
+            1
+          ],
+          [
+            "26183460",
+            1
+          ],
+          [
+            "5994690",
+            1
+          ],
+          [
+            "33332037",
+            1
+          ]
+        ]
+      },
+      {
+        "col": "KccAns",
+        "dtype": "str",
+        "nulls": 0,
+        "null_pct": 0.0,
+        "empty_or_ws": 3,
+        "nunique": 481,
+        "min_len": 0,
+        "median_len": 74.0,
+        "max_len": 645,
+        "top": [
+          [
+            "NA",
+            3
+          ],
+          [
+            "RAIN POSSIBILITY IN NEXT 2-3 DAYS BUT CLOUDY SKY",
+            3
+          ],
+          [
+            "RAIN POSSIBILITY IN NEXT 3-4 DAYS AND CLOUDY SKY",
+            3
+          ],
+          [
+            "",
+            3
+          ],
+          [
+            "DRENCHING OF CARBENDAZIM 250 GM/BIGHA IN ROOT ZONE WITH IRRIGATION",
+            3
+          ],
+          [
+            "WEATHER IS CLOUDY AND SOME CHANCES OF RAINFALL.",
+            2
+          ]
+        ]
+      },
+      {
+        "col": "QueryText",
+        "dtype": "str",
+        "nulls": 0,
+        "null_pct": 0.0,
+        "empty_or_ws": 0,
+        "nunique": 391,
+        "min_len": 4,
+        "median_len": 31.0,
+        "max_len": 116,
+        "top": [
+          [
+            "Farmer asked query on Weather",
+            57
+          ],
+          [
+            "TELL ME ABOUT WEATHER INFORMATION ?",
+            21
+          ],
+          [
+            "weather report",
+            5
+          ],
+          [
+            "WEATHER REPORT",
+            5
+          ],
+          [
+            "WEATHER INFORMATION",
+            4
+          ],
+          [
+            "Weather information ?",
+            4
+          ]
+        ]
+      },
+      {
+        "col": "QueryType",
+        "dtype": "str",
+        "nulls": 0,
+        "null_pct": 0.0,
+        "empty_or_ws": 0,
+        "nunique": 39,
+        "min_len": 1,
+        "median_len": 9.0,
+        "max_len": 56,
+        "top": [
+          [
+            "Weather",
+            197
+          ],
+          [
+            "\tPlant Protection\t",
+            101
+          ],
+          [
+            "Government Schemes",
+            43
+          ],
+          [
+            "Nutrient Management",
+            21
+          ],
+          [
+            "Fertilizer Use and Availability",
+            19
+          ],
+          [
+            "Cultural Practices",
+            16
+          ]
+        ]
+      },
+      {
+        "col": "Season",
+        "dtype": "str",
+        "nulls": 0,
+        "null_pct": 0.0,
+        "empty_or_ws": 0,
+        "nunique": 4,
+        "min_len": 2,
+        "median_len": 2.0,
+        "max_len": 6,
+        "top": [
+          [
+            "NA",
+            299
+          ],
+          [
+            "KHARIF",
+            86
+          ],
+          [
+            "RABI",
+            74
+          ],
+          [
+            "JAYAD",
+            41
+          ]
+        ]
+      },
+      {
+        "col": "Sector",
+        "dtype": "str",
+        "nulls": 0,
+        "null_pct": 0.0,
+        "empty_or_ws": 0,
+        "nunique": 4,
+        "min_len": 4,
+        "median_len": 11.0,
+        "max_len": 16,
+        "top": [
+          [
+            "AGRICULTURE",
+            386
+          ],
+          [
+            "HORTICULTURE",
+            101
+          ],
+          [
+            "9999",
+            7
+          ],
+          [
+            "ANIMAL HUSBANDRY",
+            6
+          ]
+        ]
+      },
+      {
+        "col": "StateName",
+        "dtype": "str",
+        "nulls": 0,
+        "null_pct": 0.0,
+        "empty_or_ws": 0,
+        "nunique": 19,
+        "min_len": 5,
+        "median_len": 9.0,
+        "max_len": 16,
+        "top": [
+          [
+            "UTTAR PRADESH",
+            91
+          ],
+          [
+            "RAJASTHAN",
+            63
+          ],
+          [
+            "MAHARASHTRA",
+            54
+          ],
+          [
+            "MADHYA PRADESH",
+            47
+          ],
+          [
+            "HARYANA",
+            34
+          ],
+          [
+            "PUNJAB",
+            28
+          ]
+        ]
+      },
+      {
+        "col": "day",
+        "dtype": "int64",
+        "nulls": 0,
+        "null_pct": 0.0,
+        "empty_or_ws": null,
+        "nunique": 31,
+        "min_len": null,
+        "median_len": null,
+        "max_len": null,
+        "top": [
+          [
+            "2",
+            31
+          ],
+          [
+            "12",
+            25
+          ],
+          [
+            "27",
+            24
+          ],
+          [
+            "23",
+            22
+          ],
+          [
+            "6",
+            22
+          ],
+          [
+            "3",
+            22
+          ]
+        ]
+      },
+      {
+        "col": "month",
+        "dtype": "int64",
+        "nulls": 0,
+        "null_pct": 0.0,
+        "empty_or_ws": null,
+        "nunique": 12,
+        "min_len": null,
+        "median_len": null,
+        "max_len": null,
+        "top": [
+          [
+            "7",
+            85
+          ],
+          [
+            "12",
+            77
+          ],
+          [
+            "9",
+            74
+          ],
+          [
+            "4",
+            43
+          ],
+          [
+            "5",
+            35
+          ],
+          [
+            "11",
+            34
+          ]
+        ]
+      },
+      {
+        "col": "year",
+        "dtype": "int64",
+        "nulls": 0,
+        "null_pct": 0.0,
+        "empty_or_ws": null,
+        "nunique": 17,
+        "min_len": null,
+        "median_len": null,
+        "max_len": null,
+        "top": [
+          [
+            "2017",
+            61
+          ],
+          [
+            "2016",
+            61
+          ],
+          [
+            "2023",
+            47
+          ],
+          [
+            "2014",
+            41
+          ],
+          [
+            "2015",
+            40
+          ],
+          [
+            "2019",
+            35
+          ]
+        ]
+      },
+      {
+        "col": "KccAns_eng",
+        "dtype": "str",
+        "nulls": 490,
+        "null_pct": 98.0,
+        "empty_or_ws": 0,
+        "nunique": 10,
+        "min_len": 29,
+        "median_len": 75.0,
+        "max_len": 142,
+        "top": [
+          [
+            "contact to agriculture office",
+            1
+          ],
+          [
+            "Spray (mancozeb + carbendazim) SAAF 2 gm / lit of water\r\nSpray (mancoz",
+            1
+          ],
+          [
+            "Sky will remain partly cloudy during next five days. Very heavy and he",
+            1
+          ],
+          [
+            "Recommended for Spray Ethrel 250 ppm 2.5 ml/10 litre of water",
+            1
+          ],
+          [
+            "Recommended today have no rain",
+            1
+          ],
+          [
+            "Recommended for spray mn mixture 5 gram /litre of water.",
+            1
+          ]
+        ]
+      }
+    ]
+  }
+}

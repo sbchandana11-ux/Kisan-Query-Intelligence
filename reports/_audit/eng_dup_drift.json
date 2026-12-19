@@ -1,0 +1,47 @@
+{
+  "kccans_eng": {
+    "non_null": 1490,
+    "pct": 1.36,
+    "identical": 9,
+    "years": [
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2021,
+      2022,
+      2023,
+      2024
+    ]
+  },
+  "dup_ids": {
+    "n": 129,
+    "conflict_q": 128,
+    "conflict_a": 129
+  },
+  "drift_tvd": {
+    "Category": 0.0431,
+    "Season": 0.0294,
+    "Sector": 0.0283,
+    "StateName": 0.0061,
+    "QueryType": 0.0716,
+    "Crop": 0.1407,
+    "year": 0.0486
+  },
+  "split": {
+    "train": 109500,
+    "test": 500,
+    "test_share_pct": 0.455
+  },
+  "weather": {
+    "n": 41030,
+    "pct": 37.47
+  }
+}

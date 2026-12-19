@@ -1,0 +1,119 @@
+{
+  "generated_at": "2026-11-29 17:36:45",
+  "classification": {
+    "classes": [
+      "Agriculture Mechanization",
+      "Bio-Pesticides and Bio-Fertilizers",
+      "Credit",
+      "Crop Insurance",
+      "Cultural Practices",
+      "Dairy Production",
+      "Disease Management",
+      "Fertilizer Use and Availability",
+      "Field Preparation",
+      "Government Schemes",
+      "Market Information",
+      "Nutrient Management",
+      "Other",
+      "Plant Protection",
+      "Seeds",
+      "Seeds and Planting Material",
+      "Soil Testing",
+      "Sowing Time and Weather",
+      "Training and Exposure Visits",
+      "Varieties",
+      "Water Management",
+      "Weather",
+      "Weed Management"
+    ],
+    "n_train": 88263,
+    "n_val": 12639,
+    "n_features": 46814,
+    "min_class_support": 150,
+    "best_model": "linear_svc",
+    "validation": {
+      "linear_svc": {
+        "accuracy": 0.7802832502571406,
+        "macro_f1": 0.5412081926420835,
+        "weighted_f1": 0.7853299103901716
+      },
+      "sgd": {
+        "accuracy": 0.7129519740485798,
+        "macro_f1": 0.504336546926694,
+        "weighted_f1": 0.727052535138616
+      }
+    },
+    "train_seconds": 1634.0,
+    "trained_at": "2026-11-29 16:19:16"
+  },
+  "retrieval": {
+    "index_docs": 42022,
+    "regime_a_exact_match": {
+      "relevance": "exact normalised-query match (duplicate-detection proxy)",
+      "tfidf": {
+        "hit@1": 0.9983,
+        "precision@1": 0.9983,
+        "recall@1": 0.9983,
+        "hit@3": 0.9992,
+        "precision@3": 0.3331,
+        "recall@3": 0.9992,
+        "hit@5": 0.9992,
+        "precision@5": 0.1998,
+        "recall@5": 0.9992,
+        "mrr": 0.9987,
+        "n_queries": 1198
+      }
+    },
+    "regime_b_unseen_type": {
+      "relevance": "shares QueryType label (topical proxy, unseen query text)",
+      "n_queries": 600,
+      "tfidf": {
+        "n_queries": 600,
+        "precision@1": 0.55,
+        "hit@1": 0.55,
+        "precision@3": 0.535,
+        "hit@3": 0.7183,
+        "precision@5": 0.5303,
+        "hit@5": 0.78,
+        "mrr": 0.6467
+      },
+      "semantic": {
+        "n_queries": 600,
+        "precision@1": 0.5617,
+        "hit@1": 0.5617,
+        "precision@3": 0.5272,
+        "hit@3": 0.705,
+        "precision@5": 0.5193,
+        "hit@5": 0.755,
+        "mrr": 0.6444
+      }
+    },
+    "latency_tfidf": {
+      "mean_ms": 66.95,
+      "p50_ms": 66.7,
+      "p95_ms": 84.43,
+      "max_ms": 93.79
+    }
+  },
+  "topics": {
+    "n_topics": 12,
+    "vocab_size": 2012,
+    "fit_seconds": 61.2,
+    "coherence_npmi": -0.1865,
+    "per_topic_npmi": [
+      -0.1622,
+      -0.4234,
+      -0.2326,
+      0.06,
+      -0.5009,
+      -0.2984,
+      0.1457,
+      -0.1363,
+      -0.2229,
+      0.0608,
+      -0.1783,
+      -0.3491
+    ],
+    "n_docs_scored": 5355
+  }
+}

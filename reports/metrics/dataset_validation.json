@@ -1,0 +1,82 @@
+{
+  "splits": [
+    {
+      "file": "train-00000-of-00001.parquet",
+      "split": "train",
+      "rows": 109500,
+      "columns": 16,
+      "columns_match_expected": true,
+      "missing_columns": [],
+      "extra_columns": [],
+      "nulls": {
+        "BlockName": 0,
+        "Category": 0,
+        "CreatedOn": 0,
+        "Crop": 0,
+        "DistrictName": 0,
+        "KCCCallID": 0,
+        "KccAns": 0,
+        "QueryText": 0,
+        "QueryType": 0,
+        "Season": 0,
+        "Sector": 0,
+        "StateName": 0,
+        "day": 0,
+        "month": 0,
+        "year": 0,
+        "KccAns_eng": 108010
+      },
+      "empty_query": 9,
+      "empty_answer": 820,
+      "duplicate_full_rows": 0,
+      "duplicate_call_id": 129,
+      "call_id_unique": false,
+      "date_unparseable": 0,
+      "pii_rows_query": 14,
+      "pii_rows_answer": 3600,
+      "checks_passed": true
+    },
+    {
+      "file": "test-00000-of-00001.parquet",
+      "split": "test",
+      "rows": 500,
+      "columns": 16,
+      "columns_match_expected": true,
+      "missing_columns": [],
+      "extra_columns": [],
+      "nulls": {
+        "BlockName": 0,
+        "Category": 0,
+        "CreatedOn": 0,
+        "Crop": 0,
+        "DistrictName": 0,
+        "KCCCallID": 0,
+        "KccAns": 0,
+        "QueryText": 0,
+        "QueryType": 0,
+        "Season": 0,
+        "Sector": 0,
+        "StateName": 0,
+        "day": 0,
+        "month": 0,
+        "year": 0,
+        "KccAns_eng": 490
+      },
+      "empty_query": 0,
+      "empty_answer": 3,
+      "duplicate_full_rows": 0,
+      "duplicate_call_id": 0,
+      "call_id_unique": true,
+      "date_unparseable": 0,
+      "pii_rows_query": 1,
+      "pii_rows_answer": 17,
+      "checks_passed": true
+    }
+  ],
+  "train_test_overlap": {
+    "shared_normalised_queries": 192,
+    "test_rows_query_in_train": 334,
+    "test_rows_query_in_train_pct": 66.8,
+    "call_id_overlap": 1
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "pii_train": {
+    "QueryText": {
+      "10digit_mobile": 7,
+      "phone_with_91": 33,
+      "email": 2,
+      "aadhaar_like_12": 4,
+      "landline": 10,
+      "url": 1
+    },
+    "KccAns": {
+      "10digit_mobile": 808,
+      "phone_with_91": 1841,
+      "email": 299,
+      "aadhaar_like_12": 387,
+      "landline": 2719,
+      "url": 2199
+    }
+  },
+  "pii_test": {
+    "QueryText": {
+      "10digit_mobile": 1,
+      "phone_with_91": 1,
+      "email": 0,
+      "aadhaar_like_12": 0,
+      "landline": 1,
+      "url": 0
+    },
+    "KccAns": {
+      "10digit_mobile": 5,
+      "phone_with_91": 8,
+      "email": 2,
+      "aadhaar_like_12": 1,
+      "landline": 12,
+      "url": 9
+    }
+  },
+  "samples": [
+    {
+      "KCCCallID": "10808443",
+      "StateName": "KARNATAKA",
+      "DistrictName": "RAICHUR",
+      "Crop": "Others",
+      "Category": "Others",
+      "QueryType": "Weather",
+      "Season": "NA",
+      "QueryText": "ASKING ABOUT WEATHER REPORT OF manvi",
+      "KccAns": "Precipitation 42%\r\nRather cloudy and breezy; an afternoon shower or thunderstorm in spots",
+      "CreatedOn": "2017-06-29T09:00:14.98"
+    },
+    {
+      "KCCCallID": "3421808",
+      "StateName": "ODISHA",
+      "DistrictName": "SONEPUR",
+      "Crop": "Others",
+      "Category": "Others",
+      "QueryType": "Weather",
+      "Season": "NA",
+      "QueryText": "Weather forecast for DUNGURIPALI Block",
+      "KccAns": "Weather forecast for DUNGURIPALI Block : There is no rain fall in your block till 10-06-2019 as per IMD report.",
+      "CreatedOn": "2019-06-05T16:52:08.08"
+    },
+    {
+      "KCCCallID": "64418",
+      "StateName": "WEST BENGAL",
+      "DistrictName": "MURSHIDABAD",
+      "Crop": "Coconut",
+      "Category": "Plantation Crops",
+      "QueryType": "Nutrient Management",
+      "Season": "NA",
+      "QueryText": "ASKING ABOUT NUTRIENT MANAGEMENT OF COCONUT ",
+      "KccAns": "RECOMMENDED FOR SPRAY GRADE 5  @  2 GM / LIT OF WATER. ",
+      "CreatedOn": "2019-02-04T17:16:25.03"
+    },
+    {
+      "KCCCallID": "6531853",
+      "StateName": "PUNJAB",
+      "DistrictName": "MANSA",
+      "Crop": "Paddy (Dhan)",
+      "Category": "Cereals",
+      "QueryType": "Fertilizer Use and Availability",
+      "Season": "NA",
+      "QueryText": "Information regarding how to improve growth in paddy crop?\n ",
+      "KccAns": "धान  में अच्छी बढ़वार के लिए आप 500  मिली सागरिका या बायोवीटा को 200 लीटर पानी में मिलाकर प्रति एकड़ स्प्रे करें |",
+      "CreatedOn": "2023-08-27T17:11:29.323"
+    },
+    {
+      "KCCCallID": "30831305",
+      "StateName": "MAHARASHTRA",
+      "DistrictName": "NANDED",
+      "Crop": "Others",
+      "Category": "Others",
+      "QueryType": "Weather",
+      "Season": "RABI",
+      "QueryText": "Weather report",
+      "KccAns": "Partly cloudy weather  possibility of rain.",
+      "CreatedOn": "2014-12-14T12:28:40.567"
+    },
+    {
+      "KCCCallID": "4232486",
+      "StateName": "MADHYA PRADESH",
+      "DistrictName": "HARDA",
+      "Crop": "Green Gram (Moong Bean/ Moong)",
+      "Category": "Pulses",
+      "QueryType": "Varieties",
+      "Season": "NA",
+      "QueryText": "Farmer want to know information about variety  of  moong ?",
+      "KccAns": "आप  मूंग  कि निम्न किस्म लगा सकते है :-\n के. 851,एम.एल. 131,पूसा बैसाखी, पूसा  विशाल , पूसा  105,जवाहर  मूंग  721,K 851,एच.यू.एम. 1,पी एस 16 , टी.जे. एम -3, पी.डी.एम - 11  \nआप  ग्रीष्मकालीन मूंग की  निम्न किस्में लगा सकते है :-आईपीएम 205-7 (विराट 52-55 दिनों में) pdm 139, mh 421, शिखा, सम्राट । \n",
+      "CreatedOn": "2023-02-07T18:31:14.553"
+    },
+    {
+      "KCCCallID": "4334815",
+      "StateName": "GUJARAT",
+      "DistrictName": "DAHOD",
+      "Crop": "Others",
+      "Category": "Others",
+      "QueryType": "Government Schemes",
+      "Season": "NA",
+      "QueryText": "Ask about ongoing  Animal husbandry  government scheme information of i khedut portal",
+      "KccAns": "આઇ ખેડુત પોર્ટલ પર  SERVER ERROR  હોવાથી માહિતી ચેક થઈ શકશે નહી  ",
+      "CreatedOn": "2025-05-20T11:06:36.25"
+    },
+    {
+      "KCCCallID": "29037998",
+      "StateName": "HARYANA",
+      "DistrictName": "HISSAR",
+      "Crop": "Cotton (Kapas)",
+      "Category": "Fiber Crops",
+      "QueryType": "\tPlant Protection\t",
+      "Season": "KHARIF",
+      "QueryText": "Information regarding how to control white fly/thrips in cotton crop ?",
+      "KccAns": "spray :-200 ml oburon+700 ml nimbisidien+ 100 pried in 200 litre water / acre .",
+      "CreatedOn": "2014-09-09T17:00:19.193"
+    }
+  ],
+  "templates": {
+    "Farmer asked query on ...": 12550,
+    "starts with 'asked about'": 3891,
+    "ends with '?'": 48261,
+    "all caps": 29810,
+    "len<=3 chars": 175,
+    "pure digits": 4
+  },
+  "fuzzy": {
+    "DistrictName": [
+      [
+        0.929,
+        "WEST MEDINIPUR",
+        320,
+        "EAST MEDINIPUR",
+        150
+      ],
+      [
+        0.923,
+        "WEST GODAVARI",
+        173,
+        "EAST GODAVARI",
+        164
+      ],
+      [
+        0.9,
+        "RANGAREDDY",
+        133,
+        "SANGAREDDY",
+        43
+      ],
+      [
+        0.9,
+        "EAST NIMAR",
+        232,
+        "WEST NIMAR",
+        219
+      ]
+    ],
+    "StateName": [],
+    "Crop": [
+      [
+        0.909,
+        "PEA (VEGETABLE)",
+        346,
+        "COWPEA (VEGETABLE)",
+        130
+      ],
+      [
+        0.909,
+        "OTHERS",
+        47033,
+        "OTHER",
+        28
+      ]
+    ]
+  }
+}

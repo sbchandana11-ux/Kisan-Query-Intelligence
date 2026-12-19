@@ -1,0 +1,26 @@
+context,term,gold_sense,note
+"wheat leaves are showing orange powdery pustules, is this rust disease?",rust,rust_disease,agricultural context with crop and symptom
+"the iron gate of the farm shed has rust after the rains",rust,rust_metal,metal object corrosion
+"the paint has a rust colour that matches the soil",rust,rust_colour,colour description
+"blast has dried the leaf tips of my paddy after foggy nights",blast,blast_disease,rice disease with symptom
+"the pressure cooker blast was heard across the village",blast,blast_explosion,loud explosion
+"my tomato plants wilt in the afternoon even after watering",wilt,wilt_heat,water stress not pathogen
+"bacterial wilt has killed the brinjal plants in the field",wilt,wilt_disease,pathogen with crop
+"stem borer larva is tunnelling inside the sugarcane stem",borer,borer_pest,insect in plant
+"he used a borer to make holes in the wooden plank",borer,borer_tool,woodworking tool
+"fruit rot is turning the tomato black and soft",rot,rot_disease,crop disease
+"the leftover vegetables began to rot in the heat",rot,rot_general,food decay
+"smut has replaced the wheat grain with black powder",smut,smut_disease,cereal disease
+"there was smut on his shirt after working near the chimney",smut,smut_dirt,soot stain
+"powdery mildew is covering the pea leaves with white powder",mildew,mildew_disease,crop disease with symptom
+"mildew stains appeared on the damp wall of the store room",mildew,mildew_damp,building damp
+"scale insects are stuck on the mango twigs and sucking sap",scale,scale_insect,insect on plant
+"please weigh the fertilizer on the scale before mixing",scale,scale_measure,measuring instrument
+"red spider mite is causing white stippling on the chilli leaves",mite,mite_pest,pest with symptom
+"he did not care a mite about the loss",mite,mite_amount,idiomatic small amount
+"mosaic virus has given the okra leaves a mottled yellow pattern",mosaic,mosaic_virus,plant virus
+"the temple floor had a beautiful mosaic of coloured stones",mosaic,mosaic_art,decorative pattern
+"late blight has destroyed the potato crop in the low field",blight,blight_disease,crop disease
+"the abandoned factory became a blight on the town",blight,blight_urban,urban decay
+"bacterial canker is oozing gum from the citrus stem",canker,canker_disease,plant disease
+"the horse had a canker sore inside its ear",canker,canker_sore,animal sore

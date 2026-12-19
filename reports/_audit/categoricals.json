@@ -1,0 +1,1169 @@
+{
+  "Category": {
+    "raw_distinct": 25,
+    "canon_distinct": 25,
+    "collapsed_groups": 0,
+    "lead_trail_ws_rows": 0,
+    "singletons": 1,
+    "lt10": 1,
+    "top": [
+      [
+        "Others",
+        47617
+      ],
+      [
+        "Cereals",
+        17789
+      ],
+      [
+        "Vegetables",
+        11807
+      ],
+      [
+        "Pulses",
+        6625
+      ],
+      [
+        "Oilseeds",
+        5169
+      ],
+      [
+        "Fiber Crops",
+        4279
+      ],
+      [
+        "Fruits",
+        4040
+      ],
+      [
+        "0",
+        3219
+      ],
+      [
+        "Millets",
+        2107
+      ],
+      [
+        "Condiments and Spices",
+        1489
+      ],
+      [
+        "Sugar and Starch Crops",
+        1465
+      ],
+      [
+        "Animal",
+        1225
+      ],
+      [
+        "Fodder Crops",
+        970
+      ],
+      [
+        "Plantation Crops",
+        625
+      ],
+      [
+        "Flowers",
+        455
+      ],
+      [
+        "Medicinal and Aromatic Plants",
+        214
+      ],
+      [
+        "Inland",
+        139
+      ],
+      [
+        "Drug and Narcotics",
+        84
+      ],
+      [
+        "Avian",
+        45
+      ],
+      [
+        "Beekeeping",
+        37
+      ],
+      [
+        "418",
+        36
+      ],
+      [
+        "Green Manure",
+        24
+      ],
+      [
+        "Marine",
+        21
+      ],
+      [
+        "NA",
+        18
+      ],
+      [
+        "Plantation Fruit Crop",
+        1
+      ]
+    ],
+    "collapsed_examples": {}
+  },
+  "Season": {
+    "raw_distinct": 4,
+    "canon_distinct": 4,
+    "collapsed_groups": 0,
+    "lead_trail_ws_rows": 0,
+    "singletons": 0,
+    "lt10": 0,
+    "top": [
+      [
+        "NA",
+        68640
+      ],
+      [
+        "KHARIF",
+        18897
+      ],
+      [
+        "RABI",
+        14593
+      ],
+      [
+        "JAYAD",
+        7370
+      ]
+    ],
+    "collapsed_examples": {}
+  },
+  "Sector": {
+    "raw_distinct": 10,
+    "canon_distinct": 10,
+    "collapsed_groups": 0,
+    "lead_trail_ws_rows": 0,
+    "singletons": 2,
+    "lt10": 3,
+    "top": [
+      [
+        "AGRICULTURE",
+        87402
+      ],
+      [
+        "HORTICULTURE",
+        19135
+      ],
+      [
+        "9999",
+        1439
+      ],
+      [
+        "ANIMAL HUSBANDRY",
+        1295
+      ],
+      [
+        "FISHERIES",
+        165
+      ],
+      [
+        "256",
+        36
+      ],
+      [
+        "NA",
+        18
+      ],
+      [
+        "825",
+        8
+      ],
+      [
+        "11163",
+        1
+      ],
+      [
+        "10709",
+        1
+      ]
+    ],
+    "collapsed_examples": {}
+  },
+  "StateName": {
+    "raw_distinct": 32,
+    "canon_distinct": 32,
+    "collapsed_groups": 0,
+    "lead_trail_ws_rows": 0,
+    "singletons": 0,
+    "lt10": 5,
+    "top": [
+      [
+        "UTTAR PRADESH",
+        19874
+      ],
+      [
+        "RAJASTHAN",
+        13817
+      ],
+      [
+        "MAHARASHTRA",
+        11820
+      ],
+      [
+        "MADHYA PRADESH",
+        10285
+      ],
+      [
+        "HARYANA",
+        7451
+      ],
+      [
+        "PUNJAB",
+        6230
+      ],
+      [
+        "GUJARAT",
+        5741
+      ],
+      [
+        "TAMILNADU",
+        5407
+      ],
+      [
+        "BIHAR",
+        5399
+      ],
+      [
+        "KARNATAKA",
+        4239
+      ],
+      [
+        "ODISHA",
+        4118
+      ],
+      [
+        "WEST BENGAL",
+        3567
+      ],
+      [
+        "ANDHRA PRADESH",
+        3535
+      ],
+      [
+        "TELANGANA",
+        2903
+      ],
+      [
+        "CHHATTISGARH",
+        1471
+      ],
+      [
+        "HIMACHAL PRADESH",
+        1464
+      ],
+      [
+        "UTTARAKHAND",
+        757
+      ],
+      [
+        "ASSAM",
+        579
+      ],
+      [
+        "KERALA",
+        571
+      ],
+      [
+        "TRIPURA",
+        93
+      ],
+      [
+        "NA",
+        55
+      ],
+      [
+        "MANIPUR",
+        27
+      ],
+      [
+        "MIZORAM",
+        19
+      ],
+      [
+        "MEGHALAYA",
+        16
+      ],
+      [
+        "PUDUCHERRY",
+        13
+      ],
+      [
+        "SIKKIM",
+        12
+      ],
+      [
+        "GOA",
+        11
+      ],
+      [
+        "JHARKAND",
+        8
+      ],
+      [
+        "ARUNACHAL PRADESH",
+        8
+      ],
+      [
+        "NAGALAND",
+        6
+      ],
+      [
+        "JAMMU AND KASHMIR",
+        2
+      ],
+      [
+        "DELHI",
+        2
+      ]
+    ],
+    "collapsed_examples": {}
+  },
+  "QueryType": {
+    "raw_distinct": 121,
+    "canon_distinct": 120,
+    "collapsed_groups": 1,
+    "lead_trail_ws_rows": 23165,
+    "singletons": 9,
+    "lt10": 45,
+    "top": [
+      [
+        "Weather",
+        41030
+      ],
+      [
+        "\tPlant Protection\t",
+        21778
+      ],
+      [
+        "Government Schemes",
+        10643
+      ],
+      [
+        "Nutrient Management",
+        4013
+      ],
+      [
+        "Fertilizer Use and Availability",
+        3705
+      ],
+      [
+        "Cultural Practices",
+        3441
+      ],
+      [
+        "Market Information",
+        3264
+      ],
+      [
+        "0",
+        2886
+      ],
+      [
+        "Varieties",
+        2318
+      ],
+      [
+        "Weed Management",
+        1728
+      ],
+      [
+        "9999",
+        1439
+      ],
+      [
+        "Seeds and Planting Material",
+        1033
+      ],
+      [
+        "Seeds",
+        1024
+      ],
+      [
+        "\tField Preparation\t",
+        907
+      ],
+      [
+        "187",
+        775
+      ],
+      [
+        "Sowing Time and Weather",
+        689
+      ],
+      [
+        "Bio-Pesticides and Bio-Fertilizers",
+        627
+      ],
+      [
+        "Training and Exposure Visits",
+        601
+      ],
+      [
+        "3",
+        535
+      ],
+      [
+        "Agriculture Mechanization",
+        501
+      ],
+      [
+        "\tWater Management\t",
+        475
+      ],
+      [
+        "Crop Insurance",
+        467
+      ],
+      [
+        "Soil Testing",
+        445
+      ],
+      [
+        "2",
+        430
+      ],
+      [
+        "29",
+        414
+      ],
+      [
+        "5",
+        353
+      ],
+      [
+        "Dairy Production",
+        334
+      ],
+      [
+        "Credit",
+        284
+      ],
+      [
+        "76",
+        268
+      ],
+      [
+        "Disease Management",
+        238
+      ],
+      [
+        "75",
+        226
+      ],
+      [
+        "22",
+        175
+      ],
+      [
+        "1",
+        130
+      ],
+      [
+        "Vegetative Propagation and Tissue Culture",
+        127
+      ],
+      [
+        "6",
+        110
+      ],
+      [
+        "Field Preparation",
+        106
+      ],
+      [
+        "Water Management, Micro Irrigation",
+        103
+      ],
+      [
+        "99",
+        100
+      ],
+      [
+        "Animal Production (Piggery, Goatery, Sheep Farming etc.)",
+        96
+      ],
+      [
+        "102",
+        96
+      ]
+    ],
+    "collapsed_examples": {
+      "FIELD PREPARATION": [
+        "\tField Preparation\t",
+        "Field Preparation"
+      ]
+    }
+  },
+  "Crop": {
+    "raw_distinct": 364,
+    "canon_distinct": 364,
+    "collapsed_groups": 0,
+    "lead_trail_ws_rows": 807,
+    "singletons": 54,
+    "lt10": 162,
+    "top": [
+      [
+        "Others",
+        47033
+      ],
+      [
+        "Paddy (Dhan)",
+        10282
+      ],
+      [
+        "Wheat",
+        7152
+      ],
+      [
+        "Cotton (Kapas)",
+        4270
+      ],
+      [
+        "Green Gram (Moong Bean/ Moong)",
+        2312
+      ],
+      [
+        "Groundnut (pea nut/mung phalli)",
+        2202
+      ],
+      [
+        "Black Gram (urd bean)",
+        1623
+      ],
+      [
+        "Onion",
+        1539
+      ],
+      [
+        "9999",
+        1439
+      ],
+      [
+        "Chillies",
+        1437
+      ],
+      [
+        "Potato",
+        1368
+      ],
+      [
+        "Sugarcane (Noble Cane)",
+        1322
+      ],
+      [
+        "Soybean (bhat)",
+        1303
+      ],
+      [
+        "Bengal Gram (Gram/Chick Pea/Kabuli/Chana)",
+        1302
+      ],
+      [
+        "Tomato",
+        1249
+      ],
+      [
+        "Brinjal",
+        1240
+      ],
+      [
+        "0",
+        1025
+      ],
+      [
+        "Maize (Makka)",
+        983
+      ],
+      [
+        "Bovine(Cow,Buffalo)",
+        979
+      ],
+      [
+        "Mango",
+        959
+      ],
+      [
+        "Mustard",
+        886
+      ],
+      [
+        "Bhindi(Okra/Ladysfinger)",
+        753
+      ],
+      [
+        "Pearl Millet (Bajra/Bulrush Millet/Spiked Millet)",
+        716
+      ],
+      [
+        "Pigeon pea (red gram/arhar/tur)",
+        676
+      ],
+      [
+        "Guar",
+        602
+      ],
+      [
+        "Banana",
+        489
+      ],
+      [
+        "Pomegranate",
+        466
+      ],
+      [
+        "Coconut",
+        420
+      ],
+      [
+        "Sesame (Gingelly/Til)/Sesamum",
+        418
+      ],
+      [
+        "Cucumber",
+        358
+      ],
+      [
+        "Bottle Gourd ",
+        352
+      ],
+      [
+        "Pea (Vegetable)",
+        346
+      ],
+      [
+        "Bitter Gourd",
+        343
+      ],
+      [
+        "Cumin",
+        327
+      ],
+      [
+        "Garlic",
+        324
+      ],
+      [
+        "Lentil (Masur)",
+        299
+      ],
+      [
+        "Papaya",
+        294
+      ],
+      [
+        "Coriander",
+        290
+      ],
+      [
+        "Citrus",
+        280
+      ],
+      [
+        "Turmeric",
+        267
+      ]
+    ],
+    "collapsed_examples": {}
+  },
+  "DistrictName": {
+    "raw_distinct": 604,
+    "canon_distinct": 603,
+    "collapsed_groups": 1,
+    "lead_trail_ws_rows": 399,
+    "singletons": 23,
+    "lt10": 66,
+    "top": [
+      [
+        "HANUMANGARH",
+        1394
+      ],
+      [
+        "BARMER",
+        1332
+      ],
+      [
+        "NAGAUR",
+        1067
+      ],
+      [
+        "AHMADNAGAR",
+        1010
+      ],
+      [
+        "HISSAR",
+        984
+      ],
+      [
+        "BHATINDA",
+        952
+      ],
+      [
+        "BIKANER",
+        941
+      ],
+      [
+        "JODHPUR",
+        933
+      ],
+      [
+        "CHURU",
+        912
+      ],
+      [
+        "SOLAPUR",
+        882
+      ],
+      [
+        "TIKAMGARH",
+        829
+      ],
+      [
+        "NASIK",
+        807
+      ],
+      [
+        "AURANGABAD",
+        776
+      ],
+      [
+        "BHIWANI",
+        771
+      ],
+      [
+        "LALITPUR",
+        759
+      ],
+      [
+        "BULDANA",
+        750
+      ],
+      [
+        "SIRSA",
+        728
+      ],
+      [
+        "GANGANAGAR",
+        707
+      ],
+      [
+        "NANDED",
+        701
+      ],
+      [
+        "MANSA",
+        685
+      ],
+      [
+        "JIND",
+        670
+      ],
+      [
+        "KURNOOL",
+        656
+      ],
+      [
+        "JAIPUR",
+        618
+      ],
+      [
+        "BEED",
+        605
+      ],
+      [
+        "VILLUPPURAM",
+        592
+      ],
+      [
+        "JALNA",
+        588
+      ],
+      [
+        "JUNAGADH",
+        581
+      ],
+      [
+        "SAGAR",
+        573
+      ],
+      [
+        "YEVATMAL",
+        573
+      ],
+      [
+        "FATEHABAD",
+        562
+      ],
+      [
+        "ALWAR",
+        555
+      ],
+      [
+        "JHANSI",
+        553
+      ],
+      [
+        "SHIVPURI",
+        552
+      ],
+      [
+        "SANGRUR",
+        548
+      ],
+      [
+        "TIRUVANNAMALAI",
+        539
+      ],
+      [
+        "JAISALMER",
+        537
+      ],
+      [
+        "SITAPUR",
+        531
+      ],
+      [
+        "ANANTPUR",
+        523
+      ],
+      [
+        "JALGAON",
+        519
+      ],
+      [
+        "BAREILLY",
+        515
+      ]
+    ],
+    "collapsed_examples": {
+      "BALRAMPUR": [
+        "BALRAMPUR",
+        "Balrampur"
+      ]
+    }
+  },
+  "BlockName": {
+    "raw_distinct": 5365,
+    "canon_distinct": 5315,
+    "collapsed_groups": 50,
+    "lead_trail_ws_rows": 5561,
+    "singletons": 445,
+    "lt10": 2549,
+    "top": [
+      [
+        "0   ",
+        5540
+      ],
+      [
+        "HANUMANGARH",
+        564
+      ],
+      [
+        "RAJGARH",
+        416
+      ],
+      [
+        "NOHAR",
+        394
+      ],
+      [
+        "JAISALMER",
+        353
+      ],
+      [
+        "BHADRA",
+        351
+      ],
+      [
+        "BARMER",
+        320
+      ],
+      [
+        "TALWANDI SABO",
+        295
+      ],
+      [
+        "JATARA",
+        243
+      ],
+      [
+        "BHOPALGARH",
+        225
+      ],
+      [
+        "OSIAN",
+        224
+      ],
+      [
+        "NAGAUR",
+        223
+      ],
+      [
+        "DHORIMANNA",
+        219
+      ],
+      [
+        "KOLAYAT",
+        210
+      ],
+      [
+        "DATIA",
+        204
+      ],
+      [
+        "BAYTOO",
+        202
+      ],
+      [
+        "BUDHLADA",
+        200
+      ],
+      [
+        "FATEHABAD",
+        197
+      ],
+      [
+        "TIKAMGARH",
+        194
+      ],
+      [
+        "HISAR-I",
+        193
+      ],
+      [
+        "MANSA",
+        192
+      ],
+      [
+        "ADAMPUR",
+        191
+      ],
+      [
+        "BATHINDA",
+        185
+      ],
+      [
+        "MALIA",
+        184
+      ],
+      [
+        "TARANAGAR",
+        183
+      ],
+      [
+        "LUNKARANSAR",
+        182
+      ],
+      [
+        "SARDARSHAHAR",
+        181
+      ],
+      [
+        "BIRDHA",
+        180
+      ],
+      [
+        "null",
+        176
+      ],
+      [
+        "BIKANER",
+        176
+      ],
+      [
+        "HANSI-I",
+        173
+      ],
+      [
+        "CHOHTAN",
+        171
+      ],
+      [
+        "MALEGAON",
+        169
+      ],
+      [
+        "RAJNAGAR",
+        165
+      ],
+      [
+        "MEHRONI",
+        164
+      ],
+      [
+        "MAHENDRAGARH",
+        164
+      ],
+      [
+        "SANCHORE",
+        163
+      ],
+      [
+        "KALYANPUR",
+        161
+      ],
+      [
+        "TOSHAM",
+        160
+      ],
+      [
+        "GANGANAGAR",
+        156
+      ]
+    ],
+    "collapsed_examples": {
+      "AMANPUR": [
+        "AMANPUR",
+        "Amanpur"
+      ],
+      "AMETHI": [
+        "AMETHI",
+        "Amethi"
+      ],
+      "ARNOD": [
+        "ARNOD",
+        "Arnod"
+      ],
+      "AVANASHI": [
+        "AVANASHI",
+        "Avanashi"
+      ],
+      "BAGEPALLI": [
+        "BAGEPALLI",
+        "Bagepalli"
+      ],
+      "BAIKUNTHPUR": [
+        "BAIKUNTHPUR",
+        "Baikunthpur"
+      ],
+      "BHETUA": [
+        "BHETUA",
+        "Bhetua"
+      ],
+      "CHENGANNUR": [
+        "CHENGANNUR",
+        "Chengannur"
+      ],
+      "CHHATOH": [
+        "CHHATOH",
+        "Chhatoh"
+      ],
+      "CHINTAMANI": [
+        "CHINTAMANI",
+        "Chintamani"
+      ],
+      "CHITTUMALA": [
+        "CHITTUMALA",
+        "Chittumala"
+      ],
+      "DHARAPURAM": [
+        "DHARAPURAM",
+        "Dharapuram"
+      ],
+      "DHARIAWAD": [
+        "DHARIAWAD",
+        "Dhariawad"
+      ],
+      "GANJ DUNDWARA": [
+        "GANJ DUNDWARA",
+        "Ganj Dundwara"
+      ],
+      "GAURIGANJ": [
+        "GAURIGANJ",
+        "Gauriganj"
+      ]
+    }
+  },
+  "_test_coverage": {
+    "Category": {
+      "test_distinct": 17,
+      "unseen": 0,
+      "rows_unseen": 0,
+      "examples": []
+    },
+    "Season": {
+      "test_distinct": 4,
+      "unseen": 0,
+      "rows_unseen": 0,
+      "examples": []
+    },
+    "Sector": {
+      "test_distinct": 4,
+      "unseen": 0,
+      "rows_unseen": 0,
+      "examples": []
+    },
+    "StateName": {
+      "test_distinct": 19,
+      "unseen": 0,
+      "rows_unseen": 0,
+      "examples": []
+    },
+    "QueryType": {
+      "test_distinct": 39,
+      "unseen": 0,
+      "rows_unseen": 0,
+      "examples": []
+    },
+    "Crop": {
+      "test_distinct": 78,
+      "unseen": 0,
+      "rows_unseen": 0,
+      "examples": []
+    },
+    "DistrictName": {
+      "test_distinct": 273,
+      "unseen": 0,
+      "rows_unseen": 0,
+      "examples": []
+    }
+  },
+  "_sentinels": {
+    "Category": {
+      "zeros": 3219,
+      "NA": 18,
+      "Others": 47617
+    },
+    "Crop": {
+      "zeros": 1025,
+      "9999": 1439,
+      "NA": 18,
+      "Others": 47061
+    },
+    "Season": {
+      "NA": 68640
+    },
+    "Sector": {
+      "9999": 1439,
+      "NA": 18
+    },
+    "StateName": {
+      "NA": 55
+    },
+    "DistrictName": {
+      "zeros": 196,
+      "9999": 449,
+      "NA": 55,
+      "NULL": 1
+    },
+    "BlockName": {
+      "zeros": 5540,
+      "9999": 2,
+      "NA": 62,
+      "NULL": 176
+    },
+    "QueryType": {
+      "zeros": 2886,
+      "9999": 1439,
+      "NA": 18
+    }
+  }
+}

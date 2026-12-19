@@ -1,0 +1,30 @@
+# --- python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# --- data (keep raw + small samples, ignore heavy derived caches)
+data/processed/*.parquet
+data/raw/*.parquet
+
+# --- model binaries (rebuilt by scripts/build_all.py)
+models/*.joblib
+models/*.npy
+models/*.json
+
+# --- streamlit
+.streamlit/secrets.toml
+
+# --- reports generated at runtime
+reports/figures/*.png
+reports/_audit/*.log
+
+# --- OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

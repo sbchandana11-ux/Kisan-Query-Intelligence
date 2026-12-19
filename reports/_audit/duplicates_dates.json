@@ -1,0 +1,85 @@
+{
+  "train": {
+    "rows": 109500,
+    "full": 0,
+    "q_raw": 58354,
+    "q_norm": 68174,
+    "qa_raw": 29443,
+    "qa_norm": 38927,
+    "id_dup": 129,
+    "unique_q_norm": 41326
+  },
+  "test": {
+    "rows": 500,
+    "full": 0,
+    "q_raw": 109,
+    "q_norm": 142,
+    "qa_raw": 10,
+    "qa_norm": 22,
+    "id_dup": 0,
+    "unique_q_norm": 358
+  },
+  "overlap": {
+    "shared_queries": 192,
+    "te_rows_query_in_train": 334,
+    "id_overlap": 1,
+    "te_rows_id_in_train": 1,
+    "te_rows_pair_in_train": 212
+  },
+  "dates": {
+    "train": {
+      "unparseable": 0,
+      "min": "2009-01-30 13:21:15",
+      "max": "2025-07-29 20:24:53.973000",
+      "year_mismatch": 0,
+      "month_mismatch": 0,
+      "day_mismatch": 0,
+      "years": [
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    },
+    "test": {
+      "unparseable": 0,
+      "min": "2009-02-17 20:35:49",
+      "max": "2025-07-09 21:46:35.173000",
+      "year_mismatch": 0,
+      "month_mismatch": 0,
+      "day_mismatch": 0,
+      "years": [
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  }
+}
