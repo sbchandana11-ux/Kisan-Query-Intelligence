@@ -10,7 +10,8 @@
 ![License](https://img.shields.io/badge/license-MIT-lightgrey)
 
 ---
-
+### System Dashboard
+![Kisan-Query-Intelligence Dashboard](dashboard2.png)
 ## 1. Overview
 
 Kisan Query Intelligence turns 109,500 **real Kisan Call Centre (KCC) records** into a multilingual NLP system that:
