@@ -11,7 +11,7 @@
 
 ---
 ### System Dashboard
-![Kisan-Query-Intelligence Dashboard](dashboard (2).png)
+[Kisan-Query-Intelligence Dashboard](dashboard (2).png)
 ## 1. Overview
 
 Kisan Query Intelligence turns 109,500 **real Kisan Call Centre (KCC) records** into a multilingual NLP system that:
